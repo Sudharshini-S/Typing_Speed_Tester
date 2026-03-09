@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class TypingspeedApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(TypingspeedApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(TypingspeedApplication.class, args);
+    }
 }

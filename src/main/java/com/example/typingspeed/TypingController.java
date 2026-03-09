@@ -26,7 +26,6 @@ public class TypingController {
                     + "Strong fundamentals make it easier to understand advanced concepts.");
 
     private List<String> shuffledParagraphs = new ArrayList<>(paragraphs);
-    private Random random = new Random();
 
     @GetMapping("/paragraph")
     public String getParagraph() {
