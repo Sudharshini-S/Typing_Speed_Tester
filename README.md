@@ -1,4 +1,4 @@
-TYPINF SPEED TESTER:
+TYPING SPEED TESTER:
 A web-based Typing Speed Tester application developed using Java, HTML, and CSS that measures a user’s typing speed and accuracy. The system displays random paragraphs for typing practice and calculates Words Per Minute (WPM) and typing accuracy in real time.
 The application helps users improve typing efficiency through regular practice and instant performance analysis.
 
